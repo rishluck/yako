@@ -141,6 +141,7 @@ section{isolation:isolate}.story,.pre,.comm{overflow:clip}
 .c-title{position:absolute;left:var(--gut);top:104px;font-size:clamp(26px,2.6vw,42px);z-index:2}
 .c-big{position:absolute;left:0;top:50%;width:76vw;text-align:center;transform:translateY(-62%);font:400 min(24vw,46svh)/.9 var(--display);letter-spacing:-.04em;color:var(--bone);white-space:nowrap}
 .c-fig{position:absolute;left:38vw;bottom:0;height:min(84%,860px);aspect-ratio:620/880;transform:translateX(-50%)}
+.c-fig>*{width:100%;height:100%;object-fit:contain;object-position:bottom;display:block}
 .c-fig .in{animation:cin .6s var(--out) both}@keyframes cin{from{transform:translateX(60px);opacity:0}}
 .c-info{position:absolute;right:var(--gut);top:128px;width:min(400px,29vw);display:grid;gap:18px}
 .c-info h3{font-size:clamp(24px,2vw,32px);line-height:1.15}.c-info .clan{display:flex;align-items:center;gap:12px;font-weight:700}.c-info .clan svg{width:34px;height:34px;color:var(--red-hi)}
