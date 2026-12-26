@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YAKO: samurai action RPG</title>
+<meta name="description" content="YAKO is a samurai action RPG set in Hakuya, a city where the sun never sets. Four clans, four fighters, one light to put out.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0b'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23c8102e'/%3E%3Cpath d='M6 13 16 6l10 7-10 2z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="stage" aria-hidden="true">
+  <div class="sky"></div>
+  <div class="sun"></div>
+</div>
+
+<header class="top">
+  <a class="mark" href="#hero" aria-label="YAKO, back to top"><span lang="ja" data-kanji>夜</span></a>
+  <nav id="menu" aria-label="Main">
+    <a href="#story">Story</a><a href="#world">World</a><a href="#weapons">Weapons</a><a href="#characters">Characters</a><a href="#community">Community</a>
+  </nav>
+  <a class="btn small" href="#preorder">Pre-order</a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main id="main">
+  <!-- 01 -->
+  <section id="hero" class="hero" data-sun="hero">
+    <video class="hero-vid" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1">
+      <source src="video/hero-loop-phone.mp4" type="video/mp4" media="(max-width:600px)"><source src="video/hero-loop.mp4" type="video/mp4">
+    </video>
+    <canvas class="ash" aria-hidden="true"></canvas>
+    <div class="hero-foot">
+      <h1 class="title" aria-label="YAKO"><span>YA</span><span>KO</span></h1>
+      <p class="lede">The sun over <span data-city>Hakuya</span> is a machine. Be the one thing it can’t see.</p>
+      <p class="date"><span>Samurai action RPG</span><strong data-release></strong></p>
+      <div class="actions"><a class="btn" href="#preorder">Pre-order now</a><button class="btn ghost" data-teaser><i aria-hidden="true"></i>Watch the teaser</button><button class="hold" aria-label="Pause background video"></button></div>
+    </div>
+  </section>
+
+  <!-- 02 -->
+  <section id="story" class="story" data-sun="story">
+    <img class="bam branch s-r flip" src="assets/img/bamboo-branch.webp" width="1664" height="1268" alt="" loading="lazy">
+    <h2>The sun has not set in forty years.</h2>
+    <div class="story-text">
+      <p>They built it to end crime. One light above the city, always on, reading everything it touches. No night, no corners, no secrets.</p>
+      <p>But whatever the light touches throws a shadow, and the sun cannot see into its own. The people who learned to live there have a name: <strong data-name="lower">yako</strong>.</p>
+      <p>Now the machine is failing. Four clans are racing to its core, and whoever arrives first decides what happens after dark.</p>
+    </div>
+  </section>
+
+  <section id="clans" class="clans" data-sun="clans" aria-label="The four clans">
+    <div class="rail" aria-hidden="true"></div>
+    <div class="banners"></div>
+  </section>
+
+  <!-- 03 -->
+  <section id="world" class="world" data-sun="world" aria-roledescription="carousel" aria-label="Explore the city">
+    <div class="pano" aria-hidden="true"></div>
+    <div class="world-ui">
+      <div class="place" aria-live="polite"><h2></h2><p></p></div>
+      <div class="map"><p class="map-title" data-city>Hakuya</p><div class="map-grid"></div></div>
+    </div>
+  </section>
+
+  <!-- 04 -->
+  <section id="weapons" class="weapons" data-sun="weapons">
+    <div class="w-head"><h2>Four ways to end&nbsp;it.</h2><p>Every weapon has its own stance, rhythm and reach. Pick one up.</p></div>
+    <div class="w-stage"><div class="w-now"></div><div class="slash" aria-hidden="true"></div></div>
+    <div class="w-info">
+      <div class="w-name" aria-live="polite"><h3></h3><p></p></div>
+      <div class="w-style"><h4></h4><p></p></div>
+      <dl class="w-stats"></dl>
+    </div>
+    <div class="w-pick" role="tablist" aria-label="Choose a weapon"></div>
+  </section>
+
+  <!-- 05 -->
+  <section id="characters" class="chars" data-sun="characters">
+    <img class="bam stalk c-l" src="assets/img/bamboo-pair.webp" width="1051" height="2000" alt="" loading="lazy">
+    <h2 class="c-title">Choose your shadow</h2>
+    <p class="c-big" aria-hidden="true"></p>
+    <div class="c-fig"></div>
+    <div class="c-info" id="c-panel" role="tabpanel" aria-live="polite"></div>
+    <div class="c-pick" role="tablist" aria-label="Choose a character"></div>
+  </section>
+
+  <!-- 06 -->
+  <section id="preorder" class="pre" data-sun="pre">
+    <img class="bam branch p-r flip" src="assets/img/bamboo-branch.webp" width="1664" height="1268" alt="" loading="lazy">
+    <div class="pre-head"><h2>Be there when it&nbsp;goes dark.</h2>
+      <p>Pre-order either edition and the <strong>Paper Lantern set</strong> is yours on day one: a hat, a coat and a scarf for Ren, in ash white.</p></div>
+    <form class="editions">
+      <label class="ed std"><input type="radio" name="edition" value="Standard">
+        <span class="box"><span class="cover"><i class="disc"></i><span data-cover="ren"></span><b data-name>YAKO</b></span></span>
+        <span class="ed-body"><span class="ed-name">Standard</span><span class="price" data-price="standard"></span>
+          <span class="ed-list"><span>The full game</span><span>Paper Lantern set</span></span></span></label>
+      <label class="ed dlx"><input type="radio" name="edition" value="Deluxe" checked>
+        <span class="box"><span class="cover"><i class="disc"></i><span data-cover="tetsu"></span><b data-name>YAKO</b></span></span>
+        <span class="ed-body"><span class="ed-name">Deluxe</span><span class="price" data-price="deluxe"></span>
+          <span class="ed-list"><span>The full game</span><span>Paper Lantern set</span><span>Eclipse skins for all four weapons</span><span>Four clan banners for your hideout</span><span>Digital art book and soundtrack</span></span></span></label>
+      <div class="buy">
+        <fieldset><legend>Platform</legend><div class="plats"></div></fieldset>
+        <button class="btn big" type="submit">Pre-order Deluxe</button>
+        <p class="note" role="status"></p>
+      </div>
+    </form>
+  </section>
+
+  <!-- 07 -->
+  <section id="community" class="comm" data-sun="community">
+    <img class="bam stalk m-r flip" src="assets/img/bamboo-grove.webp" width="1039" height="2000" alt="" loading="lazy">
+    <h2>Help us turn out the light.</h2>
+    <div class="comm-grid">
+      <form class="news" novalidate>
+        <label for="email">Get news, playtest dates and new footage by email.</label>
+        <div class="field"><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="news-note"><button class="btn" type="submit">Subscribe</button></div>
+        <p class="note" id="news-note" role="status"></p>
+      </form>
+      <div class="faq">
+        <details><summary>Do I pick one character?</summary><p>No. You play all four, and change between them at any safehouse. Each one sees a different side of the same story.</p></details>
+        <details><summary>Can any character use any weapon?</summary><p>Yes. Everyone starts with their own, and you can train the others from the first chapter.</p></details>
+        <details><summary>Can I finish it without being seen?</summary><p>Yes. Every location has a route through the dark. Some are kinder than others.</p></details>
+      </div>
+    </div>
+    <ul class="social"></ul>
+  </section>
+</main>
+
+<footer class="foot">
+  <span><span data-name>YAKO</span> is a fictional game, made as a design concept.</span>
+  <a href="#hero">Back to top</a>
+</footer>
+
+<dialog class="teaser" aria-label="Game teaser">
+  <video class="film" src="video/yako-fight-final.mp4" preload="none" playsinline muted aria-label="Ren and Tetsu fight in a lantern-lit bamboo courtyard"></video>
+  <div class="film-bar"><i></i></div>
+  <button class="film-x" autofocus>Close</button>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/art.js"></script>
+<script src="js/world.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
